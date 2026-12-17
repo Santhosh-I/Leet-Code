@@ -5,7 +5,7 @@ class Solution:
         res = []
 
         for c in s:
-            if c.isalnum() == True:
+            if c.isalnum():
                 res.append(c)
 
         if res == res[::-1]:
