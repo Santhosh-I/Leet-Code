@@ -8,8 +8,5 @@ class Solution:
             if c.isalnum():
                 res.append(c)
 
-        if res == res[::-1]:
-            return True
-        else:
-            return False
+        return res == res[::-1]
         
